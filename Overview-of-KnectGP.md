@@ -8,7 +8,7 @@ The KnectGP Administrative Template Pack is created from community feedback and 
 * Fixing the issue when you are cloning your display and PowerPoint overrides your display settings
 * Allowing you to change RDP Listening ports with a policy!
 
-Not only are these policies custom-made, they are also easy to read and have clear requirements! Unlike some policies that inside Microsoft's own Template Pack, read "At least Windows Server Technical Preview 4 and Windows 10 and Windows 10."
+Not only are these policies custom-made, they are also easy to read and have clear requirements! Unlike some policies that inside Microsoft's own Template Pack which read "At least Windows Server Technical Preview 4 and Windows 10 and Windows 10."
 
 # How do I get KnectGP?
 
