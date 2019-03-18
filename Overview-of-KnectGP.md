@@ -18,4 +18,4 @@ Once you have the zip you can then install the "policydefinitons" folder to your
 
 It is as easy as that!
 
-## [Download the latest release!](https://github.com/getknected/knectgp/release)
+## [Download the latest release!](https://github.com/getknected/knectgp/releases)
